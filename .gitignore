@@ -4,3 +4,5 @@ browser-profile/
 .venv/
 __pycache__/
 discord_channels.json
+discord_lang.json
+telegram_lang.json

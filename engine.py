@@ -43,6 +43,7 @@ class Settings:
     co2_training: int = 0         # 0-5
     repair_training: int = 0      # 0-5
     planes_owned: int = 0         # pesawat yang pernah dibeli (biaya hub)
+    lang: str = "id"              # bahasa balasan: "id" atau "en"
 
 
 # ---------- Rumus dasar ----------

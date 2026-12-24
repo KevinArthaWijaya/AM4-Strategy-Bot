@@ -1,0 +1,6 @@
+.env
+demand.db
+browser-profile/
+.venv/
+__pycache__/
+discord_channels.json
